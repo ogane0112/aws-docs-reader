@@ -4831,6 +4831,17 @@
       ]
     },
     {
+      "title": "Preparing metadata for Data Catalog",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.GlueDataCatalog.html",
+      "children": [
+        {
+          "title": "Metadata reference",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.GlueDataCatalog.FieldReference.html",
+          "children": null
+        }
+      ]
+    },
+    {
       "title": "Code examples",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/service_code_examples.html",
       "children": [
