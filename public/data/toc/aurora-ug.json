@@ -4283,6 +4283,671 @@
       ]
     },
     {
+      "title": "Working with data groups",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups.html",
+      "children": [
+        {
+          "title": "Overview",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-overview.html",
+          "children": null
+        },
+        {
+          "title": "Prerequisites",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-prereqs.html",
+          "children": null
+        },
+        {
+          "title": "Getting started",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-getting-started.html",
+          "children": null
+        },
+        {
+          "title": "Requirements and considerations",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-reqs-limits.html",
+          "children": null
+        },
+        {
+          "title": "Managing roles for data groups",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-users.html",
+          "children": null
+        },
+        {
+          "title": "Databases in a data group",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-using.html",
+          "children": [
+            {
+              "title": "Migrating into a data group",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-migrating.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Data group endpoints",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-endpoints.html",
+          "children": null
+        },
+        {
+          "title": "Creating a data group",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-creating.html",
+          "children": null
+        },
+        {
+          "title": "Viewing data groups",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-viewing.html",
+          "children": null
+        },
+        {
+          "title": "Moving a data group",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-moving.html",
+          "children": null
+        },
+        {
+          "title": "Deleting a data group",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-deleting.html",
+          "children": null
+        },
+        {
+          "title": "Encryption",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-encrypting.html",
+          "children": null
+        },
+        {
+          "title": "Backup and restore",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-backup.html",
+          "children": null
+        },
+        {
+          "title": "Monitoring",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-monitoring.html",
+          "children": null
+        },
+        {
+          "title": "Reference",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-data-groups-reference.html",
+          "children": null
+        }
+      ]
+    },
+    {
+      "title": "Using database cluster groups for Aurora",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html",
+      "children": [
+        {
+          "title": "Overview of database cluster groups for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-what-is.html",
+          "children": null
+        },
+        {
+          "title": "Architecture of a database cluster group for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-architecture.html",
+          "children": [
+            {
+              "title": "Data mappings and collocations",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-data-mappings.html",
+              "children": null
+            },
+            {
+              "title": "Scaleout tables and routing functions",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-scaleout-tables.html",
+              "children": null
+            },
+            {
+              "title": "Sessions, transactions, and session pinning",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sessions.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Limitations and considerations for database cluster groups for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-limitations.html",
+          "children": null
+        },
+        {
+          "title": "Getting started with database cluster groups for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-getting-started.html",
+          "children": [
+            {
+              "title": "Create a database cluster group for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-gs-create-group.html",
+              "children": null
+            },
+            {
+              "title": "Add member clusters",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-gs-add-members.html",
+              "children": null
+            },
+            {
+              "title": "Connect and check your member clusters",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-gs-connect.html",
+              "children": null
+            },
+            {
+              "title": "Enable routing and add data mappings",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-gs-routing.html",
+              "children": [
+                {
+                  "title": "Describing existing data partitions with data mappings",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-existing-split.html",
+                  "children": null
+                },
+                {
+                  "title": "Sending traffic through the routing layer",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-routing-traffic.html",
+                  "children": null
+                }
+              ]
+            },
+            {
+              "title": "Cleaning up resources",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-gs-clean-up.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Designing data placement",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-choosing-routing.html",
+          "children": [
+            {
+              "title": "Using database-level and table-level mappings",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-mapping-levels.html",
+              "children": null
+            },
+            {
+              "title": "Choosing a routing key and routing function",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-routing-key.html",
+              "children": null
+            },
+            {
+              "title": "Planning collocations and headroom",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-collocation-planning.html",
+              "children": null
+            },
+            {
+              "title": "Creating and loading a scaleout table",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-create-scaleout-table.html",
+              "children": null
+            },
+            {
+              "title": "Designing schemas and queries for one member cluster",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-schema-design.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Managing data placement",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-placement.html",
+          "children": [
+            {
+              "title": "Changing data mappings",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-changing-mappings.html",
+              "children": null
+            },
+            {
+              "title": "Changing a routing function",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-changing-routing-function.html",
+              "children": null
+            },
+            {
+              "title": "Moving data between member clusters",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-data-movement.html",
+              "children": [
+                {
+                  "title": "Moving a collocation",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-running-a-move.html",
+                  "children": null
+                },
+                {
+                  "title": "Data movement considerations",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-move-considerations.html",
+                  "children": null
+                },
+                {
+                  "title": "Rebalancing member clusters",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-rebalancing.html",
+                  "children": null
+                }
+              ]
+            },
+            {
+              "title": "Rolling out schema changes",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-schema-changes.html",
+              "children": null
+            },
+            {
+              "title": "Loading data into member clusters",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-loading-data.html",
+              "children": null
+            },
+            {
+              "title": "Copying data and running backfills",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-backfill.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Connecting to the routing endpoint",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-connecting.html",
+          "children": [
+            {
+              "title": "Managing connections",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-connection-management.html",
+              "children": null
+            },
+            {
+              "title": "Running queries and transactions through the routing layer",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-queries.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Managing a database cluster group for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-managing.html",
+          "children": [
+            {
+              "title": "Creating, modifying, and deleting a database cluster group for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-group-lifecycle.html",
+              "children": null
+            },
+            {
+              "title": "Adding and removing member clusters",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-member-clusters.html",
+              "children": null
+            },
+            {
+              "title": "Upgrading a database cluster group for Aurora in waves",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-upgrades.html",
+              "children": null
+            },
+            {
+              "title": "Backing up and restoring a database cluster group for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-backups.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Monitoring database cluster groups for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-monitoring.html",
+          "children": [
+            {
+              "title": "CloudWatch metrics for database cluster groups for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-metrics.html",
+              "children": null
+            },
+            {
+              "title": "Logs for database cluster groups for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-logging.html",
+              "children": null
+            },
+            {
+              "title": "Amazon RDS events for database cluster groups for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-group-events.html",
+              "children": null
+            },
+            {
+              "title": "Auditing access and member cluster configuration",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-auditing.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Running your first workload",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-first-workload.html",
+          "children": [
+            {
+              "title": "Preparing a test dataset",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-fw-dataset.html",
+              "children": null
+            },
+            {
+              "title": "Example workloads",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-fw-examples.html",
+              "children": null
+            },
+            {
+              "title": "Running a data movement operation",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-fw-data-movement.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Security in database cluster groups for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-security.html",
+          "children": [
+            {
+              "title": "Router users and routing layer privileges",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-router-users.html",
+              "children": null
+            },
+            {
+              "title": "Maintaining router users",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-maintaining-router-users.html",
+              "children": null
+            },
+            {
+              "title": "Encryption in transit (TLS) and at rest",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-tls.html",
+              "children": null
+            },
+            {
+              "title": "IAM and API permissions",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-iam.html",
+              "children": null
+            },
+            {
+              "title": "Network access",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-network.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Troubleshooting database cluster groups for Aurora",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-troubleshooting.html",
+          "children": [
+            {
+              "title": "Tracing a session or statement across the group",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-trace-session.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting connection and sign-in problems",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-ts-connections.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting an unreachable member cluster or a stall",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-ts-stalls.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting slow queries, long-running statements, and lock waits",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-ts-slow-queries.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting uneven load across member clusters",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-ts-uneven-load.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting routing and data mappings",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-ts-routing.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting data moves and schema changes",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-ts-operations.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Database cluster groups for Aurora reference",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-reference.html",
+          "children": [
+            {
+              "title": "Scaleout SQL reference",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-reference.html",
+              "children": [
+                {
+                  "title": "Routing function statements",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-routing-functions.html",
+                  "children": [
+                    {
+                      "title": "CREATE SCALEOUT ROUTING FUNCTION",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-create-scaleout-routing-function.html",
+                      "children": null
+                    },
+                    {
+                      "title": "DROP SCALEOUT ROUTING FUNCTION",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-drop-scaleout-routing-function.html",
+                      "children": null
+                    },
+                    {
+                      "title": "SHOW CREATE SCALEOUT ROUTING FUNCTION",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-create-scaleout-routing-function.html",
+                      "children": null
+                    },
+                    {
+                      "title": "SHOW SCALEOUT ROUTING FUNCTIONS",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-scaleout-routing-functions.html",
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "title": "Scaleout table statements",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-scaleout.html",
+                  "children": [
+                    {
+                      "title": "CREATE SCALEOUT TABLE",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-create-scaleout-table.html",
+                      "children": null
+                    },
+                    {
+                      "title": "ALTER SCALEOUT TABLE",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-alter-scaleout-table.html",
+                      "children": null
+                    },
+                    {
+                      "title": "DROP SCALEOUT TABLE",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-drop-scaleout-table.html",
+                      "children": null
+                    },
+                    {
+                      "title": "SHOW CREATE SCALEOUT TABLE",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-create-scaleout-table.html",
+                      "children": null
+                    },
+                    {
+                      "title": "SHOW SCALEOUT TABLES",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-scaleout.html",
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "title": "Data mapping statements",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-mappings.html",
+                  "children": [
+                    {
+                      "title": "SELECT FROM dbclustergroup_sys.data_mappings",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-select-data-mappings.html",
+                      "children": null
+                    },
+                    {
+                      "title": "INSERT INTO dbclustergroup_sys.data_mappings",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-insert-data-mappings.html",
+                      "children": null
+                    },
+                    {
+                      "title": "UPDATE dbclustergroup_sys.data_mappings",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-update-data-mappings.html",
+                      "children": null
+                    },
+                    {
+                      "title": "DELETE FROM dbclustergroup_sys.data_mappings",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-delete-data-mappings.html",
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "title": "Data movement statements",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-data-movement.html",
+                  "children": [
+                    {
+                      "title": "EXPLAIN ALTER DBCLUSTERGROUP MOVE COLLOCATION",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-explain-move-collocation.html",
+                      "children": null
+                    },
+                    {
+                      "title": "ALTER DBCLUSTERGROUP MOVE COLLOCATION",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-move-collocation.html",
+                      "children": null
+                    },
+                    {
+                      "title": "ALTER DBCLUSTERGROUP CUTOVER JOB",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-switch-job.html",
+                      "children": null
+                    },
+                    {
+                      "title": "ALTER DBCLUSTERGROUP CANCEL JOB",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-cancel-job.html",
+                      "children": null
+                    },
+                    {
+                      "title": "Reading move status",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-move-info.html",
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "title": "Session and EXPLAIN statements",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-session-move.html",
+                  "children": [
+                    {
+                      "title": "SET router_cluster_pin",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-set-router-cluster-pin.html",
+                      "children": null
+                    },
+                    {
+                      "title": "SET scaleout_tables_preferred_member",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-set-scaleout-tables-preferred-member.html",
+                      "children": null
+                    },
+                    {
+                      "title": "EXPLAIN",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-explain.html",
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "System tables for database cluster groups for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-system-views.html",
+              "children": [
+                {
+                  "title": "member_cluster_mappings",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sysviews-member-cluster-mappings.html",
+                  "children": null
+                },
+                {
+                  "title": "data_mappings",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sysviews-data-mappings.html",
+                  "children": null
+                },
+                {
+                  "title": "Process list table: router_processlist",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sysviews-router-processlist.html",
+                  "children": null
+                },
+                {
+                  "title": "router_user_definition",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sysviews-router-user-definition.html",
+                  "children": null
+                },
+                {
+                  "title": "move_info",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sysviews-move-info.html",
+                  "children": null
+                }
+              ]
+            },
+            {
+              "title": "Variables, character sets, and statements the routing layer answers",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-session-variables.html",
+              "children": [
+                {
+                  "title": "Routing layer session variables",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-router-session-variables.html",
+                  "children": null
+                },
+                {
+                  "title": "Supported system variables",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-system-variables.html",
+                  "children": null
+                },
+                {
+                  "title": "Status variables",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-status-variables.html",
+                  "children": null
+                },
+                {
+                  "title": "Statements the routing layer answers itself",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-router-answers.html",
+                  "children": null
+                },
+                {
+                  "title": "Character sets and collations",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-character-sets.html",
+                  "children": null
+                }
+              ]
+            },
+            {
+              "title": "Error codes for database cluster groups for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-error-reference.html",
+              "children": [
+                {
+                  "title": "Connection and sign-in errors",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-errors-connection.html",
+                  "children": null
+                },
+                {
+                  "title": "Routing and data mapping errors",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-errors-routing.html",
+                  "children": null
+                },
+                {
+                  "title": "Scaleout table and routing function errors",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-errors-scaleout.html",
+                  "children": null
+                },
+                {
+                  "title": "Data movement errors",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-errors-movement.html",
+                  "children": null
+                },
+                {
+                  "title": "Session and transaction errors",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-errors-sessions.html",
+                  "children": null
+                }
+              ]
+            },
+            {
+              "title": "Routing layer metrics reference for database cluster groups for Aurora",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-metrics-reference.html",
+              "children": null
+            },
+            {
+              "title": "Statement compatibility",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-compatibility.html",
+              "children": null
+            },
+            {
+              "title": "Drivers, ORMs, and tools",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-drivers-orms.html",
+              "children": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "Using Aurora Global Database",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html",
       "children": [
@@ -4629,43 +5294,141 @@
           "children": null
         },
         {
-          "title": "Creating zero-ETL integrations with Amazon Redshift",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.creating.html",
+          "title": "zero-ETL integrations with Amazon Redshift",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.redshift.html",
+          "children": [
+            {
+              "title": "Creating zero-ETL integrations with Amazon Redshift",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.creating.html",
+              "children": null
+            },
+            {
+              "title": "Data filtering for zero-ETL integrations",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.filtering.html",
+              "children": null
+            },
+            {
+              "title": "Adding and querying data",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.querying.html",
+              "children": null
+            },
+            {
+              "title": "Viewing and monitoring zero-ETL integrations",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.describingmonitoring.html",
+              "children": null
+            },
+            {
+              "title": "Modifying zero-ETL integrations",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.modifying.html",
+              "children": null
+            },
+            {
+              "title": "Deleting zero-ETL integrations",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.deleting.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting zero-ETL integrations",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.troubleshooting.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "zero-ETL integrations with SageMaker Lakehouse",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.smlh.html",
+          "children": [
+            {
+              "title": "Creating zero-ETL integrations with an Amazon SageMaker lakehouse",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.creating-smlh.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Integration with Amazon S3 Tables (Preview)",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.html",
+          "children": [
+            {
+              "title": "Data organization",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.data-organization.html",
+              "children": null
+            },
+            {
+              "title": "Creating an integration",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.creating.html",
+              "children": null
+            },
+            {
+              "title": "Data rules",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.data-rules.html",
+              "children": null
+            },
+            {
+              "title": "Adding data and querying",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.querying.html",
+              "children": null
+            },
+            {
+              "title": "Data type mapping",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.data-type-mapping.html",
+              "children": null
+            },
+            {
+              "title": "Schema changes",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.schema-changes.html",
+              "children": null
+            },
+            {
+              "title": "Viewing and monitoring",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.monitoring.html",
+              "children": null
+            },
+            {
+              "title": "Resyncing an integration",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.resyncing.html",
+              "children": null
+            },
+            {
+              "title": "Modifying an integration",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.modifying.html",
+              "children": null
+            },
+            {
+              "title": "Deleting an integration",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.deleting.html",
+              "children": null
+            },
+            {
+              "title": "Best practices",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.best-practices.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.troubleshooting.html",
+              "children": null
+            },
+            {
+              "title": "Security",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.security.html",
+              "children": null
+            },
+            {
+              "title": "Tutorial: Integration with Amazon S3 Tables",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/s3tables-integration.tutorial.html",
+              "children": null
+            }
+          ]
+        },
+        {
+          "title": "Limitations",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.reqs-lims.html",
           "children": null
         },
         {
-          "title": "Creating zero-ETL integrations with an Amazon SageMaker lakehouse",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.creating-smlh.html",
-          "children": null
-        },
-        {
-          "title": "Data filtering for zero-ETL integrations",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.filtering.html",
-          "children": null
-        },
-        {
-          "title": "Adding and querying data",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.querying.html",
-          "children": null
-        },
-        {
-          "title": "Viewing and monitoring zero-ETL integrations",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.describingmonitoring.html",
-          "children": null
-        },
-        {
-          "title": "Modifying zero-ETL integrations",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.modifying.html",
-          "children": null
-        },
-        {
-          "title": "Deleting zero-ETL integrations",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.deleting.html",
-          "children": null
-        },
-        {
-          "title": "Troubleshooting zero-ETL integrations",
-          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.troubleshooting.html",
+          "title": "Quotas",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.quotas.html",
           "children": null
         }
       ]
@@ -4702,6 +5465,37 @@
         {
           "title": "Scaling to 0 ACUs with auto-pause and resume",
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html",
+          "children": null
+        }
+      ]
+    },
+    {
+      "title": "Using database branches",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html",
+      "children": [
+        {
+          "title": "How database branches work",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-how-it-works.html",
+          "children": null
+        },
+        {
+          "title": "Getting started with database branches",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-getting-started.html",
+          "children": null
+        },
+        {
+          "title": "Controlling access with IAM",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-iam.html",
+          "children": null
+        },
+        {
+          "title": "Choosing clones, Blue/Green Deployments, or branches",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-choosing.html",
+          "children": null
+        },
+        {
+          "title": "Capabilities, limitations, and quotas",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-limitations.html",
           "children": null
         }
       ]
