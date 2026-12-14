@@ -6,7 +6,7 @@
     "baseUrl": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/",
     "priority": 1,
     "pageCount": 587,
-    "generatedAt": "2026-12-07T06:17:57.071442753Z"
+    "generatedAt": "2026-12-14T12:29:52.879054603Z"
   },
   {
     "id": "dynamodb-dev",
@@ -14,8 +14,8 @@
     "title": "開発者ガイド",
     "baseUrl": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/",
     "priority": 2,
-    "pageCount": 692,
-    "generatedAt": "2026-12-07T06:17:57.071442753Z"
+    "pageCount": 695,
+    "generatedAt": "2026-12-14T12:29:52.879054603Z"
   },
   {
     "id": "aurora-ug",
@@ -23,7 +23,7 @@
     "title": "ユーザーガイド",
     "baseUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/",
     "priority": 3,
-    "pageCount": 1166,
-    "generatedAt": "2026-12-07T06:17:57.071442753Z"
+    "pageCount": 1167,
+    "generatedAt": "2026-12-14T12:29:52.879054603Z"
   }
 ]

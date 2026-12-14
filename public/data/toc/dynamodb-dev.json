@@ -540,6 +540,16 @@
                   "children": null
                 },
                 {
+                  "title": "Multi-Region eventual consistency (MREC)",
+                  "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/global-tables-mrec.html",
+                  "children": null
+                },
+                {
+                  "title": "Multi-Region strong consistency (MRSC)",
+                  "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/global-tables-mrsc.html",
+                  "children": null
+                },
+                {
                   "title": "Tutorials: Creating global tables",
                   "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/V2globaltables.tutorial.html",
                   "children": null
@@ -3195,6 +3205,11 @@
               "children": null
             }
           ]
+        },
+        {
+          "title": "AWS Glue Data Catalog and AWS Context",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ddb-glue-catalog-context.html",
+          "children": null
         },
         {
           "title": "Leveraging DynamoDB Zero-ETL integration with OpenSearch Service",

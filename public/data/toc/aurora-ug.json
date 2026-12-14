@@ -1589,6 +1589,11 @@
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Security.html",
           "children": [
             {
+              "title": "Using post-quantum TLS with Aurora MySQL",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Security.Post-Quantum-TLS.html",
+              "children": null
+            },
+            {
               "title": "Password policies and Password validation in Aurora MySQL",
               "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.PasswordPolicies.html",
               "children": null
@@ -2611,12 +2616,12 @@
               "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-analytics-monitoring-troubleshooting.html",
               "children": [
                 {
-                  "title": "Monitoring",
+                  "title": "Monitoring analytics",
                   "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-analytics-monitoring.html",
                   "children": null
                 },
                 {
-                  "title": "Troubleshooting",
+                  "title": "Troubleshooting analytics",
                   "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-analytics-troubleshooting.html",
                   "children": null
                 },
