@@ -1502,6 +1502,11 @@
               "title": "IAM policy examples for activity streams",
               "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/DBActivityStreams.ManagingAccess.html",
               "children": null
+            },
+            {
+              "title": "Key policy for activity streams",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/DBActivityStreams.KeyPolicy.html",
+              "children": null
             }
           ]
         },
@@ -1631,29 +1636,17 @@
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.html",
           "children": [
             {
-              "title": "Migrating from an external MySQL database to Aurora MySQL",
-              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.ExtMySQL.html",
-              "children": [
-                {
-                  "title": "Physical migration using Percona XtraBackup and Amazon S3",
-                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.ExtMySQL.S3.html",
-                  "children": [
-                    {
-                      "title": "Reducing the physical migration time",
-                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.ExtMySQL.Prechecks.html",
-                      "children": null
-                    }
-                  ]
-                },
-                {
-                  "title": "Logical migration using mysqldump",
-                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.ExtMySQL.mysqldump.html",
-                  "children": null
-                }
-              ]
+              "title": "Preparing to migrate to Aurora MySQL",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.Prepare.html",
+              "children": null
             },
             {
-              "title": "Migrating from a MySQL DB instance to Aurora MySQL",
+              "title": "Physical migration using Percona XtraBackup and Amazon S3",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.ExtMySQL.S3.html",
+              "children": null
+            },
+            {
+              "title": "Migrating from an RDS for MySQL DB instance to Aurora MySQL",
               "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.RDSMySQL.html",
               "children": [
                 {
@@ -1667,6 +1660,27 @@
                   "children": null
                 }
               ]
+            },
+            {
+              "title": "Logical migration using MySQL Shell",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.Logical.html",
+              "children": [
+                {
+                  "title": "Best practices for bulk loads",
+                  "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.BestPractices.BulkLoad.html",
+                  "children": null
+                }
+              ]
+            },
+            {
+              "title": "Replicate and cut over",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.Replicate.html",
+              "children": null
+            },
+            {
+              "title": "Troubleshooting",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.Troubleshooting.html",
+              "children": null
             }
           ]
         },
@@ -4456,7 +4470,7 @@
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-choosing-routing.html",
           "children": [
             {
-              "title": "Using database-level and table-level mappings",
+              "title": "Using database-level, schema-level, and table-level mappings",
               "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-mapping-levels.html",
               "children": null
             },
@@ -4633,6 +4647,11 @@
               "children": null
             },
             {
+              "title": "Passthrough authentication",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-passthrough-authentication.html",
+              "children": null
+            },
+            {
               "title": "Maintaining router users",
               "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-maintaining-router-users.html",
               "children": null
@@ -4718,12 +4737,12 @@
                       "children": null
                     },
                     {
-                      "title": "SHOW CREATE SCALEOUT ROUTING FUNCTION",
+                      "title": "SHOW CREATE SCALEOUT ROUTING FUNCTION and aurora_get_scaleout_routing_functiondef",
                       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-create-scaleout-routing-function.html",
                       "children": null
                     },
                     {
-                      "title": "SHOW SCALEOUT ROUTING FUNCTIONS",
+                      "title": "SHOW SCALEOUT ROUTING FUNCTIONS and aurora_scaleout_routing_functions",
                       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-scaleout-routing-functions.html",
                       "children": null
                     }
@@ -4749,12 +4768,12 @@
                       "children": null
                     },
                     {
-                      "title": "SHOW CREATE SCALEOUT TABLE",
+                      "title": "SHOW CREATE SCALEOUT TABLE and aurora_get_scaleout_tabledef",
                       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-create-scaleout-table.html",
                       "children": null
                     },
                     {
-                      "title": "SHOW SCALEOUT TABLES",
+                      "title": "SHOW SCALEOUT TABLES and aurora_scaleout_tables",
                       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-show-scaleout.html",
                       "children": null
                     }
@@ -4802,7 +4821,7 @@
                     },
                     {
                       "title": "ALTER DBCLUSTERGROUP CUTOVER JOB",
-                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-switch-job.html",
+                      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sql-cutover-job.html",
                       "children": null
                     },
                     {
@@ -4855,7 +4874,7 @@
                   "children": null
                 },
                 {
-                  "title": "Process list table: router_processlist",
+                  "title": "Process list: router_processlist and router_stat_activity",
                   "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-sysviews-router-processlist.html",
                   "children": null
                 },
@@ -4881,12 +4900,12 @@
                   "children": null
                 },
                 {
-                  "title": "Supported system variables",
+                  "title": "Supported system variables and session parameters",
                   "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-system-variables.html",
                   "children": null
                 },
                 {
-                  "title": "Status variables",
+                  "title": "Status variables and statistics views",
                   "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups-status-variables.html",
                   "children": null
                 },
