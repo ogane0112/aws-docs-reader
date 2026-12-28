@@ -3264,8 +3264,8 @@
               "children": null
             },
             {
-              "title": "Improved memory management in Aurora PostgreSQL",
-              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.BestPractices.memory.management.html",
+              "title": "Improved resource management in Aurora PostgreSQL",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.BestPractices.resource.management.html",
               "children": null
             },
             {
